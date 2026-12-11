@@ -14,6 +14,7 @@ def _seed_sample_data() -> None:
             title="프라다 백 댓글 관리",
             content="200만 원대 프로모션 게시글 문의 응대 및 배송·정품 문의 우선 처리",
             price=2_000_000,
+            purchase_count=0,
             target_ages=["30대", "40대"],
             target_regions=["서울", "경기", "부산"],
             comments=[
@@ -24,15 +25,17 @@ def _seed_sample_data() -> None:
         ),
         MemoInput(
             title="구찌 백 댓글 관리",
-            content="100만 원대 입문 라인 반응 모니터링 및 사이즈·컬러 비교 질문 답변",
+            content="100만 원대 입문 라인 실제 구매 3명 완료 및 구매 후기 관리",
             price=1_000_000,
+            purchase_count=3,
             target_ages=["20대", "30대"],
             target_regions=["서울", "대구", "인천"],
             comments=[
-                "[20대/서울] 데일리 코디 추천 요청 -> 착용 컷 및 팁 댓글 작성",
-                "[30대/대구] 선물 포장 옵션 문의 -> 기프트 패키지 안내 완료",
+                "[구매자1] 너무좋아요",
+                "[구매자2] 너무좋아요",
+                "[구매자3] 보통이여요",
             ],
-            tags=["구찌", "100만원", "댓글관리"],
+            tags=["구찌", "100만원", "구매3명", "댓글관리"],
         ),
     ]
     for item in samples:
